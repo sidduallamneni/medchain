@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Med Chain</title>
+    <link rel=ch"stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🏥 Med Chain</h1>
+
+        <h3>Select Login Type</h3>
+
+        <button id="patientBtn" onclick="setRole('patient')">
+            👤 Patient Login
+        </button>
+
+        <button id="nurseBtn" onclick="setRole('nurse')">
+            👩‍⚕️ Nurse Login
+        </button>
+
+        <br><br>
+
+        <input type="text" id="username" placeholder="Username">
+
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="login()">
+            🔐 Login
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

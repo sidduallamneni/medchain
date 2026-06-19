@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Patient Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🏥 Patient Dashboard</h1>
+
+        <button onclick="goBack()">⬅ Back</button>
+        <button onclick="window.location='history.html'">
+            📜 Patient History
+        </button>
+        <label>
+            <input type="checkbox" id="emergency">
+            🚨 Emergency Case
+        </label>
+
+        <h3>Select Problem</h3>
+
+        <select id="symptom">
+            <option value="">Select Problem</option>
+            <option>Fever</option>
+            <option>Cough</option>
+            <option>Headache</option>
+            <option>Diabetes</option>
+            <option>Kidney Stone</option>
+            <option>Heart Problem</option>
+        </select>
+
+        <h3>Select District</h3>
+
+        <select id="district" onchange="loadMandals()">
+
+            <option value="">Select District</option>
+
+            <option>Hyderabad</option>
+            <option>Warangal</option>
+            <option>Karimnagar</option>
+            <option>Nizamabad</option>
+
+        </select>
+
+        <h3>Select Mandal</h3>
+
+        <select id="mandal" onchange="loadVillages()">
+
+            <option value="">
+                Select Mandal
+            </option>
+
+        </select>
+
+        <h3>Select Village</h3>
+
+        <select id="village">
+
+            <option value="">
+                Select Village
+            </option>
+
+        </select>
+
+        <textarea id="description" placeholder="Describe problem">
+</textarea>
+
+        <button onclick="submitCase()">
+            Submit Case
+        </button>
+
+        <h3>Recent Cases</h3>
+
+        <div id="cases"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+    <script>
+        loadPatientCases();
+    </script>
+
+</body>
+
+</html>
+
+

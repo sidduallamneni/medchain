@@ -1,0 +1,22 @@
+{
+  "buildCommand": "echo 'No build needed for static site'",
+  "outputDirectory": ".",
+  "routes": [
+    {
+      "src": "/nurse-history",
+      "dest": "/nurse-history.html"
+    },
+    {
+      "src": "/nurse",
+      "dest": "/nurse.html"
+    },
+    {
+      "src": "/patient",
+      "dest": "/patient.html"
+    },
+    {
+      "src": "/history",
+      "dest": "/history.html"
+    }
+  ]
+}

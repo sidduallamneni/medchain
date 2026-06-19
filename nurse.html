@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Nurse Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>👩‍⚕️ Nurse Dashboard</h1>
+
+        <button onclick="goBack()">
+            ⬅ Back
+        </button>
+
+        <button onclick="logout()">
+            <button onclick="window.location='nurse-history.html'">
+                📋 Nurse History
+            </button>
+            🚪 Logout
+        </button>
+
+        <h2>Patient Cases</h2>
+
+        <div id="allCases"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+    <script>
+        loadNurseCases();
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build and deployment
+dist/
+build/
+.vercel/
+.vercel
+
+# Backup and copy files
+*-Copy.*
+* Copy.*
+*.backup
+*.tmp
+
+# Credentials and secrets
+.credentials
+secrets.json
+credentials.json
+private_key.pem
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Local development
+.env.development.local
+.env.test.local
+.env.production.local
